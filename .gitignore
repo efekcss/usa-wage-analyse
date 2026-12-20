@@ -1,3 +1,7 @@
-*.RData
-*.Rhistory
-*/.Rproj.user
+# R data 
+.RData
+.Rhistory
+
+# R project dictory file
+.Rproj.user/
+
